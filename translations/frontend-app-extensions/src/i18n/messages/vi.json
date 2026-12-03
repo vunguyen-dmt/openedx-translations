@@ -833,6 +833,7 @@
   "insights.teams.remove-members.list": "Thành viên đã chọn:",
   "insights.teams.remove-members.submit": "Xóa",
   "insights.teams.remove-members.success": "Đã xóa các thành viên được chọn.",
+  "insights.teams.remove-members.progress": "Đã xóa {removed}/{total} thành viên được chọn, {failed} lỗi.",
 
   "insights.course-history.revert.title": "Xác nhận yêu cầu khôi phục phiên bản",
   "insights.course-history.revert.prompt": "Bạn có chắc muốn khôi phục {courseName} về phiên bản có id {versionId}? Việc này sẽ khôi phục khóa học về phiên bản này và KHÔNG THỂ hủy sau khi đã gửi. Để xác nhận, nhập {confirmText} vào ô bên dưới.",
